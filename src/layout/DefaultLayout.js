@@ -7,7 +7,7 @@ const DefaultLayout = ({ children }) => {
       <header className="header mb-5">
         <Header />
       </header>
-
+    # Main
       <main className="main">{children}</main>
       <footer className="footer">
         <Footer />
